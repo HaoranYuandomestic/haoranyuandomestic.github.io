@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Haoran Yuan’s personal homepage, email address and GitHub profile.">
+  <title>Haoran Yuan</title>
+  <link rel="canonical" href="https://haoranyuandomestic.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232d52cb'/%3E%3Ctext x='20' y='30' fill='white' font-family='Georgia,serif' font-size='30' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <style>
+    :root { --ink:#14213b; --blue:#2c53c6; --paper:#faf9f5; --rule:#ced3da }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 "Segoe UI",Arial,sans-serif }
+    .page { width:min(84%,1160px); margin:auto; min-height:100vh; min-height:100svh; display:flex; flex-direction:column }
+    header,footer { display:flex; justify-content:space-between; align-items:center }
+    header { padding:32px 0 24px; border-bottom:1px solid var(--rule) }
+    .mark { font: bold 30px/1 Georgia,serif; letter-spacing:-.08em }
+    .mark span { color:var(--blue); margin-left:2px }
+    a { text-decoration:none; color:inherit }
+    a:hover { color:var(--blue); text-decoration:underline; text-underline-offset:5px }
+    :focus-visible { outline:2px solid var(--blue); outline-offset:4px }
+    .github,.email,.contact { display:flex; align-items:center; gap:10px }
+    .github { font-size:15px; font-weight:500; gap:7px }
+    main { flex:1; display:grid; grid-template-columns:53% 47%; align-items:center; padding:54px 0 }
+    h1 { font:400 clamp(48px,6.7vw,94px)/1.12 Georgia,"Times New Roman",serif; letter-spacing:-.055em; margin:0 0 26px }
+    .contact { font-size:clamp(15px,1.4vw,19px); color:#304769; gap:6px }
+    .email svg { color:var(--blue); width:1.16em; height:1.16em }
+    button { color:#576683; background:none; border:0; border-radius:7px; padding:10px; display:grid; place-items:center; cursor:pointer; position:relative }
+    button:hover { background:#e6ecfa; color:var(--blue) }
+    #status { position:absolute; top:100%; background:var(--ink); color:white; white-space:nowrap; font:13px/1.5 "Segoe UI",sans-serif; border-radius:5px }
+    #status:not(:empty) { padding:4px 10px }
+    .art { width:100%; display:block; justify-self:end; color:var(--blue) }
+    footer { padding:22px 0 30px; border-top:1px solid var(--rule); font-size:14px; color:#58667c }
+    footer a { display:flex; align-items:center; gap:7px }
+    @media(max-width:760px) {
+      .page { width:88% }
+      header { padding:24px 0 18px }
+      main { grid-template-columns:100%; align-content:center; justify-items:center; gap:42px; padding:50px 0 42px }
+      h1 { font-size:clamp(43px,13vw,77px); text-align:center; margin-bottom:16px }
+      .contact { justify-content:center; font-size:clamp(13px,3.8vw,18px); gap:1px }
+      .email { gap:7px }
+      #status { right:0 }
+      .art { width:min(90%,385px); justify-self:center }
+      footer { font-size:12px; padding:17px 0 22px }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="mark" aria-hidden="true">HY<span>.</span></div>
+      <a class="github" href="https://github.com/HaoranYuandomestic">GitHub
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M3.5 3H13v9.5"/></svg>
+      </a>
+    </header>
+    <main>
+      <div>
+        <h1>Haoran Yuan</h1>
+        <div class="contact">
+          <a class="email" href="mailto:haoranyuandomestic@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+            <span>haoranyuandomestic@gmail.com</span>
+          </a>
+          <button type="button" aria-label="Copy email address" title="Copy email address">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A2.5 2.5 0 0 0 2.5 5v9A1.5 1.5 0 0 0 4 15.5h1"/></svg>
+            <span id="status" role="status"></span>
+          </button>
+        </div>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="-274 -244 548 474" fill="none" stroke="currentColor" stroke-width="1.05" stroke-opacity=".84">
+<ellipse rx="100.78" ry="41.65" transform="translate(145.00 -17.98) rotate(47.12)"/>
+<ellipse rx="97.18" ry="43.87" transform="translate(146.79 -13.28) rotate(52.65)"/>
+<ellipse rx="93.72" ry="46.15" transform="translate(148.20 -8.69) rotate(58.23)"/>
+<ellipse rx="90.49" ry="48.47" transform="translate(149.24 -4.21) rotate(63.82)"/>
+<ellipse rx="87.55" ry="50.82" transform="translate(149.87 0.14) rotate(69.35)"/>
+<ellipse rx="84.96" ry="53.18" transform="translate(150.08 4.37) rotate(74.76)"/>
+<ellipse rx="82.79" ry="55.51" transform="translate(149.87 8.47) rotate(80.01)"/>
+<ellipse rx="81.08" ry="57.80" transform="translate(149.21 12.46) rotate(85.02)"/>
+<ellipse rx="79.86" ry="60.02" transform="translate(148.10 16.33) rotate(89.76)"/>
+<ellipse rx="79.17" ry="62.16" transform="translate(146.54 20.08) rotate(94.19)"/>
+<ellipse rx="79.01" ry="64.19" transform="translate(144.51 23.73) rotate(98.27)"/>
+<ellipse rx="79.40" ry="66.09" transform="translate(142.01 27.27) rotate(101.97)"/>
+<ellipse rx="80.31" ry="67.85" transform="translate(139.04 30.72) rotate(105.27)"/>
+<ellipse rx="81.74" ry="69.44" transform="translate(135.60 34.08) rotate(108.16)"/>
+<ellipse rx="83.65" ry="70.86" transform="translate(131.70 37.36) rotate(110.65)"/>
+<ellipse rx="86.01" ry="72.08" transform="translate(127.34 40.56) rotate(112.74)"/>
+<ellipse rx="88.75" ry="73.11" transform="translate(122.53 43.70) rotate(114.44)"/>
+<ellipse rx="91.82" ry="73.92" transform="translate(117.28 46.78) rotate(115.77)"/>
+<ellipse rx="95.15" ry="74.50" transform="translate(111.60 49.81) rotate(116.78)"/>
+<ellipse rx="98.68" ry="74.87" transform="translate(105.52 52.80) rotate(117.50)"/>
+<ellipse rx="102.32" ry="75.00" transform="translate(99.04 55.74) rotate(117.97)"/>
+<ellipse rx="106.00" ry="74.90" transform="translate(92.18 58.66) rotate(118.24)"/>
+<ellipse rx="109.64" ry="74.57" transform="translate(84.98 61.54) rotate(118.38)"/>
+<ellipse rx="113.15" ry="74.02" transform="translate(77.46 64.41) rotate(118.43)"/>
+<ellipse rx="116.46" ry="73.24" transform="translate(69.63 67.24) rotate(118.46)"/>
+<ellipse rx="119.51" ry="72.25" transform="translate(61.54 70.06) rotate(118.53)"/>
+<ellipse rx="122.22" ry="71.05" transform="translate(53.20 72.85) rotate(118.70)"/>
+<ellipse rx="124.53" ry="69.66" transform="translate(44.66 75.63) rotate(119.02)"/>
+<ellipse rx="126.40" ry="68.09" transform="translate(35.94 78.37) rotate(119.55)"/>
+<ellipse rx="127.79" ry="66.36" transform="translate(27.08 81.09) rotate(120.33)"/>
+<ellipse rx="128.66" ry="64.48" transform="translate(18.11 83.77) rotate(121.42)"/>
+<ellipse rx="129.00" ry="62.47" transform="translate(9.08 86.40) rotate(122.85)"/>
+<ellipse rx="128.79" ry="60.35" transform="translate(0.00 88.98) rotate(124.65)"/>
+<ellipse rx="128.05" ry="58.13" transform="translate(-9.08 91.50) rotate(126.84)"/>
+<ellipse rx="126.79" ry="55.85" transform="translate(-18.11 93.95) rotate(129.43)"/>
+<ellipse rx="125.03" ry="53.53" transform="translate(-27.08 96.31) rotate(132.43)"/>
+<ellipse rx="122.82" ry="51.18" transform="translate(-35.94 98.57) rotate(135.84)"/>
+<ellipse rx="120.21" ry="48.82" transform="translate(-44.66 100.71) rotate(139.64)"/>
+<ellipse rx="117.24" ry="46.49" transform="translate(-53.20 102.72) rotate(143.81)"/>
+<ellipse rx="113.98" ry="44.20" transform="translate(-61.54 104.59) rotate(148.32)"/>
+<ellipse rx="110.51" ry="41.98" transform="translate(-69.63 106.29) rotate(153.14)"/>
+<ellipse rx="106.90" ry="39.84" transform="translate(-77.46 107.81) rotate(158.22)"/>
+<ellipse rx="103.22" ry="37.81" transform="translate(-84.98 109.12) rotate(163.51)"/>
+<ellipse rx="99.57" ry="35.91" transform="translate(-92.18 110.23) rotate(168.96)"/>
+<ellipse rx="96.00" ry="34.15" transform="translate(-99.04 111.09) rotate(174.51)"/>
+<ellipse rx="92.62" ry="32.56" transform="translate(-105.52 111.71) rotate(180.10)"/>
+<ellipse rx="89.47" ry="31.14" transform="translate(-111.60 112.05) rotate(185.67)"/>
+<ellipse rx="86.64" ry="29.92" transform="translate(-117.28 112.11) rotate(191.17)"/>
+<ellipse rx="84.19" ry="28.89" transform="translate(-122.53 111.86) rotate(196.53)"/>
+<ellipse rx="82.17" ry="28.08" transform="translate(-127.34 111.30) rotate(201.70)"/>
+<ellipse rx="80.62" ry="27.50" transform="translate(-131.70 110.41) rotate(206.63)"/>
+<ellipse rx="79.57" ry="27.13" transform="translate(-135.60 109.17) rotate(211.27)"/>
+<ellipse rx="79.06" ry="27.00" transform="translate(-139.04 107.59) rotate(215.59)"/>
+<ellipse rx="79.08" ry="27.10" transform="translate(-142.01 105.64) rotate(219.54)"/>
+<ellipse rx="79.64" ry="27.43" transform="translate(-144.51 103.33) rotate(223.11)"/>
+<ellipse rx="80.73" ry="27.98" transform="translate(-146.54 100.65) rotate(226.28)"/>
+<ellipse rx="82.33" ry="28.76" transform="translate(-148.10 97.59) rotate(229.04)"/>
+<ellipse rx="84.39" ry="29.75" transform="translate(-149.21 94.15) rotate(231.39)"/>
+<ellipse rx="86.88" ry="30.95" transform="translate(-149.87 90.34) rotate(233.34)"/>
+<ellipse rx="89.74" ry="32.34" transform="translate(-150.08 86.16) rotate(234.92)"/>
+<ellipse rx="92.90" ry="33.91" transform="translate(-149.87 81.62) rotate(236.14)"/>
+<ellipse rx="96.31" ry="35.64" transform="translate(-149.24 76.72) rotate(237.05)"/>
+<ellipse rx="99.89" ry="37.52" transform="translate(-148.20 71.48) rotate(237.68)"/>
+<ellipse rx="103.55" ry="39.53" transform="translate(-146.79 65.90) rotate(238.08)"/>
+<ellipse rx="107.22" ry="41.65" transform="translate(-145.00 60.02) rotate(238.30)"/>
+<ellipse rx="110.82" ry="43.87" transform="translate(-142.86 53.83) rotate(238.40)"/>
+<ellipse rx="114.28" ry="46.15" transform="translate(-140.40 47.38) rotate(238.44)"/>
+<ellipse rx="117.51" ry="48.47" transform="translate(-137.62 40.66) rotate(238.48)"/>
+<ellipse rx="120.45" ry="50.82" transform="translate(-134.56 33.72) rotate(238.57)"/>
+<ellipse rx="123.04" ry="53.18" transform="translate(-131.23 26.57) rotate(238.78)"/>
+<ellipse rx="125.21" ry="55.51" transform="translate(-127.64 19.25) rotate(239.17)"/>
+<ellipse rx="126.92" ry="57.80" transform="translate(-123.84 11.78) rotate(239.78)"/>
+<ellipse rx="128.14" ry="60.02" transform="translate(-119.82 4.20) rotate(240.66)"/>
+<ellipse rx="128.83" ry="62.16" transform="translate(-115.62 -3.47) rotate(241.86)"/>
+<ellipse rx="128.99" ry="64.19" transform="translate(-111.25 -11.19) rotate(243.41)"/>
+<ellipse rx="128.60" ry="66.09" transform="translate(-106.73 -18.93) rotate(245.33)"/>
+<ellipse rx="127.69" ry="67.85" transform="translate(-102.09 -26.65) rotate(247.66)"/>
+<ellipse rx="126.26" ry="69.44" transform="translate(-97.33 -34.32) rotate(250.38)"/>
+<ellipse rx="124.35" ry="70.86" transform="translate(-92.47 -41.91) rotate(253.52)"/>
+<ellipse rx="121.99" ry="72.08" transform="translate(-87.53 -49.38) rotate(257.06)"/>
+<ellipse rx="119.25" ry="73.11" transform="translate(-82.53 -56.71) rotate(260.99)"/>
+<ellipse rx="116.18" ry="73.92" transform="translate(-77.47 -63.84) rotate(265.28)"/>
+<ellipse rx="112.85" ry="74.50" transform="translate(-72.37 -70.77) rotate(269.89)"/>
+<ellipse rx="109.32" ry="74.87" transform="translate(-67.24 -77.44) rotate(274.80)"/>
+<ellipse rx="105.68" ry="75.00" transform="translate(-62.08 -83.84) rotate(279.96)"/>
+<ellipse rx="102.00" ry="74.90" transform="translate(-56.91 -89.94) rotate(285.31)"/>
+<ellipse rx="98.36" ry="74.57" transform="translate(-51.72 -95.71) rotate(290.80)"/>
+<ellipse rx="94.85" ry="74.02" transform="translate(-46.54 -101.12) rotate(296.37)"/>
+<ellipse rx="91.54" ry="73.24" transform="translate(-41.35 -106.16) rotate(301.96)"/>
+<ellipse rx="88.49" ry="72.25" transform="translate(-36.16 -110.80) rotate(307.52)"/>
+<ellipse rx="85.78" ry="71.05" transform="translate(-30.98 -115.03) rotate(312.98)"/>
+<ellipse rx="83.47" ry="69.66" transform="translate(-25.80 -118.83) rotate(318.28)"/>
+<ellipse rx="81.60" ry="68.09" transform="translate(-20.63 -122.18) rotate(323.38)"/>
+<ellipse rx="80.21" ry="66.36" transform="translate(-15.47 -125.09) rotate(328.21)"/>
+<ellipse rx="79.34" ry="64.48" transform="translate(-10.31 -127.53) rotate(332.75)"/>
+<ellipse rx="79.00" ry="62.47" transform="translate(-5.15 -129.51) rotate(336.95)"/>
+<ellipse rx="79.21" ry="60.35" transform="translate(-0.00 -131.02) rotate(340.78)"/>
+<ellipse rx="79.95" ry="58.13" transform="translate(5.15 -132.06) rotate(344.21)"/>
+<ellipse rx="81.21" ry="55.85" transform="translate(10.31 -132.64) rotate(347.24)"/>
+<ellipse rx="82.97" ry="53.53" transform="translate(15.47 -132.76) rotate(349.87)"/>
+<ellipse rx="85.18" ry="51.18" transform="translate(20.63 -132.42) rotate(352.09)"/>
+<ellipse rx="87.79" ry="48.82" transform="translate(25.80 -131.65) rotate(353.91)"/>
+<ellipse rx="90.76" ry="46.49" transform="translate(30.98 -130.45) rotate(355.37)"/>
+<ellipse rx="94.02" ry="44.20" transform="translate(36.16 -128.83) rotate(356.48)"/>
+<ellipse rx="97.49" ry="41.98" transform="translate(41.35 -126.82) rotate(357.29)"/>
+<ellipse rx="101.10" ry="39.84" transform="translate(46.54 -124.42) rotate(357.83)"/>
+<ellipse rx="104.78" ry="37.81" transform="translate(51.72 -121.67) rotate(358.17)"/>
+<ellipse rx="108.43" ry="35.91" transform="translate(56.91 -118.57) rotate(358.34)"/>
+<ellipse rx="112.00" ry="34.15" transform="translate(62.08 -115.17) rotate(358.42)"/>
+<ellipse rx="115.38" ry="32.56" transform="translate(67.24 -111.46) rotate(358.45)"/>
+<ellipse rx="118.53" ry="31.14" transform="translate(72.37 -107.50) rotate(358.50)"/>
+<ellipse rx="121.36" ry="29.92" transform="translate(77.47 -103.29) rotate(358.63)"/>
+<ellipse rx="123.81" ry="28.89" transform="translate(82.53 -98.86) rotate(358.89)"/>
+<ellipse rx="125.83" ry="28.08" transform="translate(87.53 -94.24) rotate(359.34)"/>
+<ellipse rx="127.38" ry="27.50" transform="translate(92.47 -89.45) rotate(360.04)"/>
+<ellipse rx="128.43" ry="27.13" transform="translate(97.33 -84.53) rotate(361.02)"/>
+<ellipse rx="128.94" ry="27.00" transform="translate(102.09 -79.49) rotate(362.34)"/>
+<ellipse rx="128.92" ry="27.10" transform="translate(106.73 -74.36) rotate(364.01)"/>
+<ellipse rx="128.36" ry="27.43" transform="translate(111.25 -69.17) rotate(366.06)"/>
+<ellipse rx="127.27" ry="27.98" transform="translate(115.62 -63.93) rotate(368.52)"/>
+<ellipse rx="125.67" ry="28.76" transform="translate(119.82 -58.67) rotate(371.39)"/>
+<ellipse rx="123.61" ry="29.75" transform="translate(123.84 -53.41) rotate(374.66)"/>
+<ellipse rx="121.12" ry="30.95" transform="translate(127.64 -48.16) rotate(378.33)"/>
+<ellipse rx="118.26" ry="32.34" transform="translate(131.23 -42.96) rotate(382.38)"/>
+<ellipse rx="115.10" ry="33.91" transform="translate(134.56 -37.81) rotate(386.78)"/>
+<ellipse rx="111.69" ry="35.64" transform="translate(137.62 -32.72) rotate(391.50)"/>
+<ellipse rx="108.11" ry="37.52" transform="translate(140.40 -27.71) rotate(396.50)"/>
+<ellipse rx="104.45" ry="39.53" transform="translate(142.86 -22.80) rotate(401.72)"/></svg>
+    </main>
+    <footer>
+      <span>© Haoran Yuan</span>
+      <a href="https://github.com/HaoranYuandomestic?tab=repositories">Public repositories <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+  <script>
+    const email = document.querySelector('.email span');
+    const feedback = document.getElementById('status');
+    let timer;
+    document.querySelector('button').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email.textContent);
+        feedback.textContent = 'Copied!';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(email);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = 'Email selected';
+      }
+      clearTimeout(timer);
+      timer = setTimeout(() => feedback.textContent = '', 1800);
+    });
+  </script>
+</body>
+</html>
